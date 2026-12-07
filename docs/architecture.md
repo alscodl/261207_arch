@@ -72,7 +72,7 @@ flowchart LR
     PodA -->|애플리케이션 데이터 읽기·쓰기| RDSPrimary
     PodB -->|애플리케이션 데이터 읽기·쓰기| RDSPrimary
     PodC -->|애플리케이션 데이터 읽기·쓰기| RDSPrimary
-    RDSPrimary -.->|동기 복제 (Multi-AZ)| RDSStandby
+    RDSPrimary -.->|"동기 복제 - Multi-AZ"| RDSStandby
 ```
 
 ## 주요 설계 고려사항
